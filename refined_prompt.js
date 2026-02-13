@@ -1,0 +1,1 @@
+function addNumbers(a, b) { if (typeof a !== "number" || typeof b !== "number") { throw new Error("Inputs must be numbers"); } if (a === null || b === null || a === undefined || b === undefined) { throw new Error("Inputs cannot be null or undefined"); } return a + b; }
